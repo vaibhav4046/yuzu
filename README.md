@@ -28,7 +28,7 @@ free tiers, so live answers can fall back to the deterministic path when a daily
 
 - **Prompt-injection-resistant LLM evaluation.** Every listing is scored by five deterministic rule
   dimensions, the Llama Prompt Guard 2 classifier and an LLM analyst; the model can add a floor but
-  never lift one, so no outage or injected instruction turns a `FLAGGED` listing `TRUSTED`
+  never lift one, so no model outage or rate limit turns a `FLAGGED` listing `TRUSTED`
   ([`lib/assay/`](lib/assay), [`test/grader-gaming.test.ts`](test/grader-gaming.test.ts),
   [`test/critical-floor.test.ts`](test/critical-floor.test.ts)).
 - **An agent-to-agent protocol over HTTP and MCP.** An eight-stage broker

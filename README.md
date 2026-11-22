@@ -84,7 +84,9 @@ contract line and the receipt both say the deal was signed without proof.
 
 ## Quickstart
 
-Needs Node 22.
+Needs Node 22 (what CI and the deployment use). On Node 24.22 under Windows the tests and
+`next build` pass, but locally served API routes sent headers with an empty body in our run;
+pages rendered fine. Use Node 22 for `npm run dev`.
 
 ```bash
 git clone https://github.com/vaibhav4046/yuzu && cd yuzu

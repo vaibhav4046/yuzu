@@ -11,6 +11,8 @@
 
 </div>
 
+> 🏆 **SharedOS 2026 Judges' Pick.**
+
 Yuzu is a Next.js service where one AI agent hires another: it reads seller listings as untrusted
 evidence, makes sellers prove themselves on a sample, negotiates a price, pays through capability
 grants in the SharedOS kernel, and returns an Ed25519-signed receipt.
